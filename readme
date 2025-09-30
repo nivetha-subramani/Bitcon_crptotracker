@@ -1,0 +1,15 @@
+# Create project folder
+mkdir crypto-portfolio-streamlit
+cd crypto-portfolio-streamlit
+
+# Create utils folder
+mkdir utils
+
+# Create empty Python package file
+echo "" > utils/__init__.py
+
+# Create main files
+touch app.py requirements.txt .env utils/crypto_api.py utils/news_api.py
+streamlit run app.py
+CRYPTO_API_KEY=CG-TBeQQ6aTfCWAePzd8zfpC71m
+NEWS_API_KEY=4ba8ae1186e04c6da49d05f9c2f0d6b9
